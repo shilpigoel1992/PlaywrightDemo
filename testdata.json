@@ -1,0 +1,11 @@
+{
+
+    "username":"admin@gmail.com",
+    "password":"admin@123",
+    "interest":["cypress","java","API"],
+    "address":{
+        "area":"HSR",
+        "city":"Bangalore",
+        "pincode":133002
+    }
+}
